@@ -1,0 +1,30 @@
+ * Serving Flask app 'dashboard_app'
+ * Debug mode: off
+Loading YOLOv8 tracking model. First run may download the model file.
+Loading weapon model: models/weapon-yolov8n-v2.pt
+Loading MediaPipe hand SOS model: models/hand_landmarker.task
+LoiteringDetector ready | threshold=10s | loitering=enabled | tracker=botsort.yaml | pose=enabled | sharp_objects=custom model | hand_sos=enabled | abandoned=enabled | nightwatch=enabled
+WARNING not enough matching points
+WARNING not enough matching points
+WARNING not enough matching points
+WARNING not enough matching points
+WARNING not enough matching points
+WARNING not enough matching points
+WARNING not enough matching points
+WARNING not enough matching points
+WARNING not enough matching points
+WARNING not enough matching points
+WARNING not enough matching points
+Loading YOLOv8 tracking model. First run may download the model file.
+Loading weapon model: models/weapon-yolov8n-v2.pt
+Loading MediaPipe hand SOS model: models/hand_landmarker.task
+LoiteringDetector ready | threshold=10s | loitering=enabled | tracker=botsort.yaml | pose=enabled | sharp_objects=custom model | hand_sos=enabled | abandoned=enabled | nightwatch=enabled
+Loading YOLOv8 tracking model. First run may download the model file.
+Loading weapon model: models/weapon-yolov8n-v2.pt
+Loading MediaPipe hand SOS model: models/hand_landmarker.task
+LoiteringDetector ready | threshold=10s | loitering=enabled | tracker=botsort.yaml | pose=enabled | sharp_objects=custom model | hand_sos=enabled | abandoned=enabled | nightwatch=enabled
+Loading YOLOv8 tracking model. First run may download the model file.
+Loading weapon model: models/weapon-yolov8n-v2.pt
+Loading MediaPipe hand SOS model: models/hand_landmarker.task
+LoiteringDetector ready | threshold=10s | loitering=enabled | tracker=botsort.yaml | pose=enabled | sharp_objects=custom model | hand_sos=enabled | abandoned=enabled | nightwatch=enabled
+Loading YOLOv8 tracking model. First run may download the model file.
